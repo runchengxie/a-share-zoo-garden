@@ -18367,5 +18367,18 @@
     "zoo_extended_net_ret": 0.01939104,
     "zoo_strict_net_nav": 1.187812,
     "zoo_extended_net_nav": 1.612955
+  },
+  {
+    "date": "20261125",
+    "zoo_strict_ret": -0.12639415,
+    "zoo_extended_ret": -0.11378076,
+    "benchmark_ret": -0.01562113,
+    "zoo_strict_nav": 1.03768,
+    "zoo_extended_nav": 1.429432,
+    "benchmark_nav": 0.8629,
+    "zoo_strict_net_ret": -0.12639415,
+    "zoo_extended_net_ret": -0.11378076,
+    "zoo_strict_net_nav": 1.03768,
+    "zoo_extended_net_nav": 1.429432
   }
 ]

@@ -1,6 +1,6 @@
 {
   "schema_version": "association-study.v1",
-  "as_of": "2026-11-04",
+  "as_of": "2026-11-25",
   "status": "registered_observation",
   "evidence_tier": "single_provider_unreconciled",
   "benchmark": "510300.SH",
@@ -8,68 +8,321 @@
     {
       "id": "sheep-2027-002086-sz",
       "ts_code": "002086.SZ",
-      "status": "awaiting_baseline",
-      "windows": []
+      "status": "evaluated",
+      "baseline_date": "2026-11-05",
+      "windows": [
+        {
+          "horizon": 1,
+          "end_date": "2026-11-06",
+          "status": "observed",
+          "stock_return": 0.09972299168975085,
+          "benchmark_return": -0.016924910607866717,
+          "excess_return": 0.11664790229761757
+        },
+        {
+          "horizon": 5,
+          "end_date": "2026-11-12",
+          "status": "observed",
+          "stock_return": 0.4293628808864265,
+          "benchmark_return": -0.019308700834326675,
+          "excess_return": 0.44867158172075317
+        },
+        {
+          "horizon": 20,
+          "end_date": "2026-12-03",
+          "status": "not_matured"
+        }
+      ]
     },
     {
       "id": "sheep-2027-600261-sh",
       "ts_code": "600261.SH",
-      "status": "awaiting_baseline",
-      "windows": []
+      "status": "evaluated",
+      "baseline_date": "2026-11-05",
+      "windows": [
+        {
+          "horizon": 1,
+          "end_date": "2026-11-06",
+          "status": "observed",
+          "stock_return": 0.09979633401221988,
+          "benchmark_return": -0.016924910607866717,
+          "excess_return": 0.1167212446200866
+        },
+        {
+          "horizon": 5,
+          "end_date": "2026-11-12",
+          "status": "observed",
+          "stock_return": 0.29735234215885953,
+          "benchmark_return": -0.019308700834326675,
+          "excess_return": 0.3166610429931862
+        },
+        {
+          "horizon": 20,
+          "end_date": "2026-12-03",
+          "status": "not_matured"
+        }
+      ]
     },
     {
       "id": "sheep-2027-300739-sz",
       "ts_code": "300739.SZ",
-      "status": "awaiting_baseline",
-      "windows": []
+      "status": "evaluated",
+      "baseline_date": "2026-11-05",
+      "windows": [
+        {
+          "horizon": 1,
+          "end_date": "2026-11-06",
+          "status": "observed",
+          "stock_return": -0.09000414765657394,
+          "benchmark_return": -0.016924910607866717,
+          "excess_return": -0.07307923704870722
+        },
+        {
+          "horizon": 5,
+          "end_date": "2026-11-12",
+          "status": "observed",
+          "stock_return": -0.04769805060141019,
+          "benchmark_return": -0.019308700834326675,
+          "excess_return": -0.028389349767083516
+        },
+        {
+          "horizon": 20,
+          "end_date": "2026-12-03",
+          "status": "not_matured"
+        }
+      ]
     },
     {
       "id": "sheep-2027-002949-sz",
       "ts_code": "002949.SZ",
-      "status": "awaiting_baseline",
-      "windows": []
+      "status": "evaluated",
+      "baseline_date": "2026-11-05",
+      "windows": [
+        {
+          "horizon": 1,
+          "end_date": "2026-11-06",
+          "status": "observed",
+          "stock_return": -0.0542215336948102,
+          "benchmark_return": -0.016924910607866717,
+          "excess_return": -0.03729662308694348
+        },
+        {
+          "horizon": 5,
+          "end_date": "2026-11-12",
+          "status": "observed",
+          "stock_return": 0.05344694035631292,
+          "benchmark_return": -0.019308700834326675,
+          "excess_return": 0.0727556411906396
+        },
+        {
+          "horizon": 20,
+          "end_date": "2026-12-03",
+          "status": "not_matured"
+        }
+      ]
     },
     {
       "id": "sheep-2027-000819-sz",
       "ts_code": "000819.SZ",
-      "status": "awaiting_baseline",
-      "windows": []
+      "status": "evaluated",
+      "baseline_date": "2026-11-05",
+      "windows": [
+        {
+          "horizon": 1,
+          "end_date": "2026-11-06",
+          "status": "observed",
+          "stock_return": 0.008710801393728262,
+          "benchmark_return": -0.016924910607866717,
+          "excess_return": 0.02563571200159498
+        },
+        {
+          "horizon": 5,
+          "end_date": "2026-11-12",
+          "status": "observed",
+          "stock_return": 0.014808362369338024,
+          "benchmark_return": -0.019308700834326675,
+          "excess_return": 0.0341170632036647
+        },
+        {
+          "horizon": 20,
+          "end_date": "2026-12-03",
+          "status": "not_matured"
+        }
+      ]
     },
     {
       "id": "sheep-2027-002696-sz",
       "ts_code": "002696.SZ",
-      "status": "awaiting_baseline",
-      "windows": []
+      "status": "evaluated",
+      "baseline_date": "2026-11-05",
+      "windows": [
+        {
+          "horizon": 1,
+          "end_date": "2026-11-06",
+          "status": "observed",
+          "stock_return": 0.011893870082342106,
+          "benchmark_return": -0.016924910607866717,
+          "excess_return": 0.028818780690208823
+        },
+        {
+          "horizon": 5,
+          "end_date": "2026-11-12",
+          "status": "observed",
+          "stock_return": 0.0686184812442816,
+          "benchmark_return": -0.019308700834326675,
+          "excess_return": 0.08792718207860828
+        },
+        {
+          "horizon": 20,
+          "end_date": "2026-12-03",
+          "status": "not_matured"
+        }
+      ]
     },
     {
       "id": "sheep-2027-000591-sz",
       "ts_code": "000591.SZ",
-      "status": "awaiting_baseline",
-      "windows": []
+      "status": "evaluated",
+      "baseline_date": "2026-11-05",
+      "windows": [
+        {
+          "horizon": 1,
+          "end_date": "2026-11-06",
+          "status": "observed",
+          "stock_return": -0.015217391304347516,
+          "benchmark_return": -0.016924910607866717,
+          "excess_return": 0.0017075193035192004
+        },
+        {
+          "horizon": 5,
+          "end_date": "2026-11-12",
+          "status": "observed",
+          "stock_return": 0.023913043478261065,
+          "benchmark_return": -0.019308700834326675,
+          "excess_return": 0.04322174431258774
+        },
+        {
+          "horizon": 20,
+          "end_date": "2026-12-03",
+          "status": "not_matured"
+        }
+      ]
     },
     {
       "id": "sheep-2027-600558-sh",
       "ts_code": "600558.SH",
-      "status": "awaiting_baseline",
-      "windows": []
+      "status": "evaluated",
+      "baseline_date": "2026-11-05",
+      "windows": [
+        {
+          "horizon": 1,
+          "end_date": "2026-11-06",
+          "status": "observed",
+          "stock_return": -0.06049822064056942,
+          "benchmark_return": -0.016924910607866717,
+          "excess_return": -0.043573310032702706
+        },
+        {
+          "horizon": 5,
+          "end_date": "2026-11-12",
+          "status": "observed",
+          "stock_return": 0.06049822064056931,
+          "benchmark_return": -0.019308700834326675,
+          "excess_return": 0.07980692147489599
+        },
+        {
+          "horizon": 20,
+          "end_date": "2026-12-03",
+          "status": "not_matured"
+        }
+      ]
     },
     {
       "id": "sheep-2027-002300-sz",
       "ts_code": "002300.SZ",
-      "status": "awaiting_baseline",
-      "windows": []
+      "status": "evaluated",
+      "baseline_date": "2026-11-05",
+      "windows": [
+        {
+          "horizon": 1,
+          "end_date": "2026-11-06",
+          "status": "observed",
+          "stock_return": 0.03019323671497598,
+          "benchmark_return": -0.016924910607866717,
+          "excess_return": 0.047118147322842696
+        },
+        {
+          "horizon": 5,
+          "end_date": "2026-11-12",
+          "status": "observed",
+          "stock_return": 0.03985507246376807,
+          "benchmark_return": -0.019308700834326675,
+          "excess_return": 0.059163773298094746
+        },
+        {
+          "horizon": 20,
+          "end_date": "2026-12-03",
+          "status": "not_matured"
+        }
+      ]
     },
     {
       "id": "sheep-2027-002580-sz",
       "ts_code": "002580.SZ",
-      "status": "awaiting_baseline",
-      "windows": []
+      "status": "evaluated",
+      "baseline_date": "2026-11-05",
+      "windows": [
+        {
+          "horizon": 1,
+          "end_date": "2026-11-06",
+          "status": "observed",
+          "stock_return": -0.05824232969318777,
+          "benchmark_return": -0.016924910607866717,
+          "excess_return": -0.04131741908532105
+        },
+        {
+          "horizon": 5,
+          "end_date": "2026-11-12",
+          "status": "observed",
+          "stock_return": -0.0431617264690588,
+          "benchmark_return": -0.019308700834326675,
+          "excess_return": -0.023853025634732128
+        },
+        {
+          "horizon": 20,
+          "end_date": "2026-12-03",
+          "status": "not_matured"
+        }
+      ]
     },
     {
       "id": "sheep-2027-002088-sz",
       "ts_code": "002088.SZ",
-      "status": "awaiting_baseline",
-      "windows": []
+      "status": "evaluated",
+      "baseline_date": "2026-11-05",
+      "windows": [
+        {
+          "horizon": 1,
+          "end_date": "2026-11-06",
+          "status": "observed",
+          "stock_return": 0.10019841269841279,
+          "benchmark_return": -0.016924910607866717,
+          "excess_return": 0.1171233233062795
+        },
+        {
+          "horizon": 5,
+          "end_date": "2026-11-12",
+          "status": "observed",
+          "stock_return": 0.006944444444444642,
+          "benchmark_return": -0.019308700834326675,
+          "excess_return": 0.026253145278771317
+        },
+        {
+          "horizon": 20,
+          "end_date": "2026-12-03",
+          "status": "not_matured"
+        }
+      ]
     },
     {
       "id": "sheep-2027-002029-sz",
@@ -87,10 +340,10 @@
   "cohort_id": "cohort-20261104",
   "provider": "tushare_compatible",
   "fallback_requested_this_run": false,
-  "generated_at": "2026-11-05T00:40:18.448466+08:00",
+  "generated_at": "2026-11-26T11:26:18.230028+08:00",
   "scheduled_baseline": "2026-11-05",
   "input_check": {
-    "date": "2026-11-04",
+    "date": "2026-11-25",
     "expected_stocks": 11,
     "complete_stocks": 11,
     "benchmark_complete": true
@@ -99,8 +352,8 @@
     "sample": "bcd3d91bb4bae70d9840d9d2f2a0f85aec19eb7c74e22b5f4e2b04ecdbf52674",
     "protocol": "ddeb83dbf62c59904ccd65e0d5c168be1fa6c5c1be3b4e844bbce9210f4ca66a",
     "registration": "45a4f19b1d6d0f0ace280e6cdeb3e6f846767cc02a93a323a7f3a9002f74690c",
-    "calendar": "928fd53c3bc89b34a43c1f2da13e8de1290d94c776adb57a64722af9e2104a9c",
-    "prices": "e13a746d7b8df04c4c91b08183258efd036b51270b0d7f27218b18e87d917af4"
+    "calendar": "6282e124449cf3c55781364a39f58074e247abb6a43c32730991403206bcbfcf",
+    "prices": "2410150fa8b361f0ee84a2266e0f71074ff826c0ed834a9253f7e6c175c74cf3"
   },
   "engine_sha256": "60530bb0e47829a2204073b652d8605808e9c80617474c0e0cb7c97017666c77",
   "collector_sha256": "739d2d749fd361c469ac7ed7790dcfef74e6ad6f2f118316586650f1dc422352"
