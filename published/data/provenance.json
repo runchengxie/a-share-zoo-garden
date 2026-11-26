@@ -1,16 +1,16 @@
 {
   "schema_version": "zoo.provenance.v1",
-  "generated_at": "2026-11-26T03:26:58.833152+00:00",
+  "generated_at": "2026-11-26T18:40:38.736295+00:00",
   "evidence_tier": "research_proxy",
   "delisting_policy": "last_price_proxy",
   "independent_recompute_through": null,
-  "published_snapshot_through": "20261125",
+  "published_snapshot_through": "20261126",
   "files": {
-    "published/data/metadata.json": "2f8f7885df3c60bd90a0cdf4e86e392eb9371d286afb8ac2f054eeda6feab962",
-    "published/data/latest.json": "7a8c3c1a72ffa95f60ee80871ad2952192d57734835d902a4ef0011bbab34fc4",
-    "published/data/history.json": "17215481cfb4a3ad5fdc7cd70068e6a91167f6ebdb974712b08013be7ea12112",
-    "published/data/constituents.json": "edc825192c355f348c6a87d4e122f97c90688bd7964b3dba79fe1771a60102c1",
-    "published/data/changes.json": "80ffb88e74b1494fd89462bee3903bf9cc056d2cf74d651bd565c739476f7a75",
+    "published/data/metadata.json": "6fdd204510bbcaa7050a5541728fcb3c1d2c825f57eb241f64593d3b5c6fddb8",
+    "published/data/latest.json": "b21af13f135834c14eb9dc05484a08c31de73b635c260e3ffae7b0e4888a4538",
+    "published/data/history.json": "6a481ad9336be335a0394f9d82c51ddbdd3312a0eba7ce6535d1c2d0fb53950b",
+    "published/data/constituents.json": "99323057fccac48149a1fff3beb22fa4b3234f0bf493b401e5c1dde1084187f0",
+    "published/data/changes.json": "7ab230117b8bab7a0179820af6a30e084d994757cb3d5c375adc3f4117cf3f86",
     "published/data/delisting_audit.json": "606706ceed86996310e7c5508d1308a3e9295086044cb9a61528c01af10df338",
     "configs/rules.yml": "891f7c53716d91d6548c931492160d39c11d776ddf782faef8eb2f9c96e70b22"
   }
