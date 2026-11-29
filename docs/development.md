@@ -20,7 +20,7 @@ Both gardens and the CSI 300 ETF benchmark start at NAV 1 at the close of 2021-0
 
 ## Quick start
 
-Requirements: Python 3.11 or newer, [uv](https://docs.astral.sh/uv/) and a Tushare token.
+Use Python 3.11.5 or newer, [uv](https://docs.astral.sh/uv/) and a Tushare token.
 
 `zoo-index` skips PNG generation by default. Add `--chart` for `data/chart.png`, or use `zoo-chart` to redraw an existing NAV file.
 
@@ -96,7 +96,7 @@ The website defaults to `en-US` and provides a `zh-CN` switch. A valid `?lang=` 
 
 ## Python support migration
 
-Python 3.10 is no longer supported: the security fixes in Pillow 13 require Python 3.11. Upgrade the interpreter before recreating the environment. Python 3.11 and 3.13 are the validation targets. Business APIs and data formats are unchanged.
+Python 3.10 is no longer supported. The security fixes in Pillow 13 require Python 3.11. SoupSieve security fixes also require Python 3.11.5 or newer. Upgrade the interpreter before recreating the environment. Python 3.11 and 3.13 are the validation targets. Business APIs and data formats are unchanged.
 
 ```bash
 uv python install 3.11
