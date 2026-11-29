@@ -1,0 +1,4 @@
+include src/build_support.py
+include published/data/association_registration.json
+include published/association-study/cohort-20261104/sample.json
+include published/association-study/cohort-20261104/protocol.json

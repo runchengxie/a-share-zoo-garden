@@ -88,6 +88,10 @@ npm run build
 
 The `formal` extra installs the pinned execution and contract dependencies on Python 3.12+. On older supported Python versions, tests requiring `backtest_runtime` are skipped. CI runs the Python checks above and the frontend checks. `uv audit --frozen` reports dependency vulnerabilities without blocking CI. Coverage is reported by pytest; no minimum is configured. Unexpected warnings fail tests; intentional warnings must be captured explicitly.
 
+CI also builds an sdist and a wheel from that sdist, installs the wheel with locked base dependencies in a separate environment, and runs `tests/acceptance/association_wheel.py` outside the checkout with Python `-I`. The probe checks the installed module origin, exact bytes of the three frozen association inputs, synthetic observation collection and sanitized provider failures. It makes no provider requests.
+
+The wheel bundles `association_registration.json`, the cohort sample and its protocol from their authoritative `published/` paths. The build copies these files into package resources without changing the originals. Editable installs continue to read the source copies. No current observations, raw provider data or credentials are bundled.
+
 If a cross-repository contract test fails, run `uv run --extra formal python scripts/diagnose_runtime_dependencies.py`. It reports the actual Python executable, package versions, module paths, and installed Git revisions so you can compare them with `pyproject.toml` and `uv.lock`. CI prints the same diagnostic before pytest. Missing packages and invalid installation metadata are reported explicitly. The diagnostic does not validate behavior or replace contract tests, and it omits source URLs that may contain credentials.
 
 Browser regressions start a local Vite server, read public snapshot fixtures, and block external requests. They verify narrow layouts in both locales and the unknown stored-locale fallback, while keeping wide evidence tables scrollable. They do not validate live font delivery or provider access. Chromium must be installed; Linux hosts may need `npx playwright install --with-deps chromium` for system dependencies.

@@ -32,6 +32,9 @@ zoo-formal-diagnostic = "zoo_index.formal_execution:main"
 package-dir = { "" = "src" }
 py-modules = ["run_daily", "redraw_chart"]
 
+[tool.setuptools.cmdclass]
+build_py = "build_support.BuildPy"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
@@ -41,6 +44,7 @@ dev = [
   "pytest-cov",
   "ruff",
   "ty",
+  "setuptools>=68",
 ]
 
 [tool.pytest.ini_options]
