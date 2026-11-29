@@ -7,6 +7,8 @@ import hashlib
 import json
 import os
 from datetime import datetime, time, timedelta
+from importlib.resources import files
+from importlib.resources.abc import Traversable
 from pathlib import Path
 from typing import Protocol
 
@@ -85,7 +87,18 @@ def _hash_frame(frame: pd.DataFrame) -> str:
     return hashlib.sha256(frame.to_csv(index=False).encode()).hexdigest()
 
 
-def collect_observation(root: Path, source: ObservationSource, now: datetime) -> dict:
+def _resource_root() -> Path | Traversable:
+    bundled = files("zoo_index").joinpath("_association_data")
+    if bundled.is_dir():
+        return bundled
+    # Editable installs use the same authoritative inputs that build the wheel.
+    source = Path(__file__).resolve().parents[2]
+    if (source / "pyproject.toml").is_file():
+        return source
+    raise FileNotFoundError("installed association inputs are unavailable")
+
+
+def collect_observation(root: Path | Traversable, source: ObservationSource, now: datetime) -> dict:
     if now.tzinfo is None:
         raise ValueError("now must include timezone")
     now = now.astimezone(SHANGHAI)
@@ -193,8 +206,7 @@ def main(argv: list[str] | None = None) -> int:
             token2=os.environ.get("TUSHARE_TOKEN_2", "").strip() or None,
             api_url2=os.environ.get("TUSHARE_API_URL", "").strip() or None,
         )
-        root = Path(__file__).resolve().parents[2]
-        report = collect_observation(root, source, now)
+        report = collect_observation(_resource_root(), source, now)
         _write(output, report)
         print(f"association observation: {report['status']} as_of={report['as_of']}")
         return 0

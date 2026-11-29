@@ -42,6 +42,22 @@ jobs:
       - name: Pytest
         run: uv run --extra formal pytest
 
+      - name: Verify the installed association module from an sdist-derived wheel
+        run: |
+          uv build --sdist --out-dir "$RUNNER_TEMP/zoo-dist"
+          uv build "$RUNNER_TEMP/zoo-dist/a_share_zoo_garden-0.1.0.tar.gz" \
+            --wheel --out-dir "$RUNNER_TEMP/zoo-wheel"
+          uv export --frozen --no-dev --no-emit-project --no-editable --no-hashes \
+            --output-file "$RUNNER_TEMP/zoo-wheel-requirements.txt"
+          uv venv --python "${{ matrix.python-version }}" "$RUNNER_TEMP/zoo-wheel-env"
+          uv pip install --python "$RUNNER_TEMP/zoo-wheel-env/bin/python" \
+            --requirement "$RUNNER_TEMP/zoo-wheel-requirements.txt" \
+            "$RUNNER_TEMP/zoo-wheel/a_share_zoo_garden-0.1.0-py3-none-any.whl"
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/zoo-wheel-env/bin/python" -I \
+            "$GITHUB_WORKSPACE/tests/acceptance/association_wheel.py" \
+            --expected-root "$GITHUB_WORKSPACE" --output-dir "$RUNNER_TEMP/zoo-wheel-check"
+
       - name: uv audit
         run: uv audit --frozen
         # 数据科学依赖（idna/lxml/pillow 等）存在较多传递依赖 CVE，

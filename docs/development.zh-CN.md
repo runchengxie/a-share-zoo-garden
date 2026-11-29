@@ -127,6 +127,10 @@ npm run build
 
 跨仓契约测试失败时，运行 `uv run --extra formal python scripts/diagnose_runtime_dependencies.py`。它会输出实际使用的 Python 可执行文件、包版本、模块路径和已安装的 Git revision，便于与 `pyproject.toml` 和 `uv.lock` 核对。CI 会在 pytest 前输出相同诊断，并明确标记缺失的包或无效的安装元数据。诊断不验证功能，也不能代替契约测试。输出省略了可能包含凭据的来源 URL。
 
+CI 还会构建 sdist，再从 sdist 构建 wheel，在独立环境中安装 wheel 和锁定的基础依赖。随后在源码目录之外，使用 Python `-I` 运行 `tests/acceptance/association_wheel.py`。检查涵盖安装模块来源、三份冻结关联研究输入的原始字节、合成行情采集和安全的供应商失败输出，不请求真实供应商。
+
+wheel 从权威 `published/` 路径读取 `association_registration.json`、样本和协议，将它们复制为包内资源。原始文件保持不变，editable 安装继续读取源码副本。包内不包含当前观察结果、供应商原始数据或凭证。
+
 浏览器回归启动本地 Vite 服务，读取公开快照作为测试数据，并拦截外部请求。它检查中英文及未知语言偏好回退时的窄屏布局，保留证据表格的内部滚动，不验证线上字体或供应商服务。运行前需安装 Chromium；Linux 主机可能需要用 `npx playwright install --with-deps chromium` 安装系统依赖。
 
 网页默认使用 `en-US`，并提供 `zh-CN` 切换。有效的 `?lang=` 参数优先于保存的 `a-share-zoo-locale` 偏好。未知值使用已保存的偏好，或回退到英文。语言只改变同一份公开 JSON 快照的展示。
