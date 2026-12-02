@@ -1,5 +1,5 @@
 {
-  "date": "20261130",
+  "date": "20261201",
   "strict": [
     {
       "ts_code": "688312.SH",
@@ -121,12 +121,6 @@
       "ts_code": "603313.SH",
       "name": "梦百合",
       "keyword": "百合",
-      "forced": false
-    },
-    {
-      "ts_code": "603268.SH",
-      "name": "松发股份",
-      "keyword": "松发",
       "forced": false
     },
     {
