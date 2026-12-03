@@ -1,6 +1,6 @@
 {
   "schema_version": "association-study.v1",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-03",
   "status": "registered_observation",
   "evidence_tier": "single_provider_unreconciled",
   "benchmark": "510300.SH",
@@ -30,7 +30,10 @@
         {
           "horizon": 20,
           "end_date": "2026-12-03",
-          "status": "not_matured"
+          "status": "observed",
+          "stock_return": 0.23545706371191133,
+          "benchmark_return": -0.015733015494636682,
+          "excess_return": 0.251190079206548
         }
       ]
     },
@@ -59,7 +62,10 @@
         {
           "horizon": 20,
           "end_date": "2026-12-03",
-          "status": "not_matured"
+          "status": "observed",
+          "stock_return": -0.2179226069246436,
+          "benchmark_return": -0.015733015494636682,
+          "excess_return": -0.20218959143000692
         }
       ]
     },
@@ -88,7 +94,10 @@
         {
           "horizon": 20,
           "end_date": "2026-12-03",
-          "status": "not_matured"
+          "status": "observed",
+          "stock_return": -0.07963500622148478,
+          "benchmark_return": -0.015733015494636682,
+          "excess_return": -0.0639019907268481
         }
       ]
     },
@@ -117,7 +126,10 @@
         {
           "horizon": 20,
           "end_date": "2026-12-03",
-          "status": "not_matured"
+          "status": "observed",
+          "stock_return": -0.15491866769945783,
+          "benchmark_return": -0.015733015494636682,
+          "excess_return": -0.13918565220482115
         }
       ]
     },
@@ -146,7 +158,10 @@
         {
           "horizon": 20,
           "end_date": "2026-12-03",
-          "status": "not_matured"
+          "status": "observed",
+          "stock_return": 0.07317073170731714,
+          "benchmark_return": -0.015733015494636682,
+          "excess_return": 0.08890374720195382
         }
       ]
     },
@@ -175,7 +190,10 @@
         {
           "horizon": 20,
           "end_date": "2026-12-03",
-          "status": "not_matured"
+          "status": "observed",
+          "stock_return": -0.36596523330283626,
+          "benchmark_return": -0.015733015494636682,
+          "excess_return": -0.3502322178081996
         }
       ]
     },
@@ -204,7 +222,10 @@
         {
           "horizon": 20,
           "end_date": "2026-12-03",
-          "status": "not_matured"
+          "status": "observed",
+          "stock_return": -0.09347826086956501,
+          "benchmark_return": -0.015733015494636682,
+          "excess_return": -0.07774524537492833
         }
       ]
     },
@@ -233,7 +254,10 @@
         {
           "horizon": 20,
           "end_date": "2026-12-03",
-          "status": "not_matured"
+          "status": "observed",
+          "stock_return": -0.19928825622775814,
+          "benchmark_return": -0.015733015494636682,
+          "excess_return": -0.18355524073312146
         }
       ]
     },
@@ -262,7 +286,10 @@
         {
           "horizon": 20,
           "end_date": "2026-12-03",
-          "status": "not_matured"
+          "status": "observed",
+          "stock_return": -0.18478260869565222,
+          "benchmark_return": -0.015733015494636682,
+          "excess_return": -0.16904959320101554
         }
       ]
     },
@@ -291,7 +318,10 @@
         {
           "horizon": 20,
           "end_date": "2026-12-03",
-          "status": "not_matured"
+          "status": "observed",
+          "stock_return": -0.186167446697868,
+          "benchmark_return": -0.015733015494636682,
+          "excess_return": -0.17043443120323132
         }
       ]
     },
@@ -320,7 +350,10 @@
         {
           "horizon": 20,
           "end_date": "2026-12-03",
-          "status": "not_matured"
+          "status": "observed",
+          "stock_return": -0.2946428571428571,
+          "benchmark_return": -0.015733015494636682,
+          "excess_return": -0.2789098416482204
         }
       ]
     },
@@ -340,10 +373,10 @@
   "cohort_id": "cohort-20261104",
   "provider": "tushare_compatible",
   "fallback_requested_this_run": false,
-  "generated_at": "2026-12-02T14:11:50.014828+08:00",
+  "generated_at": "2026-12-03T18:41:12.494130+08:00",
   "scheduled_baseline": "2026-11-05",
   "input_check": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "expected_stocks": 11,
     "complete_stocks": 11,
     "benchmark_complete": true
@@ -352,8 +385,8 @@
     "sample": "bcd3d91bb4bae70d9840d9d2f2a0f85aec19eb7c74e22b5f4e2b04ecdbf52674",
     "protocol": "ddeb83dbf62c59904ccd65e0d5c168be1fa6c5c1be3b4e844bbce9210f4ca66a",
     "registration": "45a4f19b1d6d0f0ace280e6cdeb3e6f846767cc02a93a323a7f3a9002f74690c",
-    "calendar": "220f32376a863901a053fa62e47cacd0c79e068cfbd3d2e3d081b8288717354b",
-    "prices": "7892f90a2ccb9bc483ed4644a163542a32769957b43527d705d4ee76b64cdc6a"
+    "calendar": "aaac824f7419c20030721469bec40c49b6356f68febfec707d239e570128d36d",
+    "prices": "b9f46e1adb0b67c46efb03e957d14ae7e44215c5d91f9a81d35f321bc76938d2"
   },
   "engine_sha256": "60530bb0e47829a2204073b652d8605808e9c80617474c0e0cb7c97017666c77",
   "collector_sha256": "2f59877d997c82b279cb93fadae0ad7f69b7193423f97f57297b9d07e157ec6a"

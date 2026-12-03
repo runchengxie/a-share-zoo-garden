@@ -1,5 +1,5 @@
 {
-  "date": "20261201",
+  "date": "20261203",
   "changes": {
     "strict": {
       "new_in": [],
@@ -7,12 +7,7 @@
     },
     "extended": {
       "new_in": [],
-      "removed": [
-        {
-          "ts_code": "603268.SH",
-          "name": "松发股份"
-        }
-      ]
+      "removed": []
     }
   },
   "suspected_noise": {
