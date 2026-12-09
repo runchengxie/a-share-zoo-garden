@@ -1,6 +1,6 @@
 {
   "schema_version": "association-study.v1",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "status": "registered_observation",
   "evidence_tier": "single_provider_unreconciled",
   "benchmark": "510300.SH",
@@ -373,10 +373,10 @@
   "cohort_id": "cohort-20261104",
   "provider": "tushare_compatible",
   "fallback_requested_this_run": false,
-  "generated_at": "2026-12-09T04:54:47.781959+08:00",
+  "generated_at": "2026-12-10T07:43:54.873378+08:00",
   "scheduled_baseline": "2026-11-05",
   "input_check": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "expected_stocks": 11,
     "complete_stocks": 11,
     "benchmark_complete": true
@@ -385,8 +385,8 @@
     "sample": "bcd3d91bb4bae70d9840d9d2f2a0f85aec19eb7c74e22b5f4e2b04ecdbf52674",
     "protocol": "ddeb83dbf62c59904ccd65e0d5c168be1fa6c5c1be3b4e844bbce9210f4ca66a",
     "registration": "45a4f19b1d6d0f0ace280e6cdeb3e6f846767cc02a93a323a7f3a9002f74690c",
-    "calendar": "1d6b01669ea3ae97b7348954848cfdff2f040e6615821c2aced57d4ff3bb34f0",
-    "prices": "af97a41af4888d6f8de6a02ecdfb6c5aba54c5dd296e8d2210d3008bd7bb4704"
+    "calendar": "ff3e4f714a7def3573accb998e05ef88aa7987c83281303f7aa4e76c40a579bd",
+    "prices": "9596f5e81c6cc647826f83469573e794c05befe16633fa18a02640d308ac374a"
   },
   "engine_sha256": "60530bb0e47829a2204073b652d8605808e9c80617474c0e0cb7c97017666c77",
   "collector_sha256": "2f59877d997c82b279cb93fadae0ad7f69b7193423f97f57297b9d07e157ec6a"
